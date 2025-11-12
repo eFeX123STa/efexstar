@@ -1,0 +1,13 @@
+.centered{
+    text-align: center;
+}
+/* Purple button styling */
+.btn-primary {
+  background-color: purple !important;
+  border-color: purple !important;
+}
+
+.btn-primary:hover {
+  background-color: darkviolet !important;
+  border-color: darkviolet !important;
+}

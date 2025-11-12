@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Hotel Lunar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    
+    .contact-section {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f8f9fa;
+      padding: 40px 0;
+    }
+
+    .contact-card {
+      width: 100%;
+      max-width: 500px;
+      border: none;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      padding: 25px;
+    }
+
+    .btn-purple {
+      background-color: purple;
+      color: #fff;
+      border: none;
+    }
+
+    .btn-purple:hover {
+      background-color: darkviolet;
+    }
+    .nav-item:hover{transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.2s ease;
+
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand" href="#">Hotel Lunar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Rooms&Entries.html">Rooms & Suites</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact us.html" style="color: purple;">Contacts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active position-relative">
+        <img src="assets/images/hotel3.jpg" class="d-block w-100" alt="Hotel image">
+        <div class="carousel-caption position-absolute top-50 start-50 translate-middle">
+          <h2 class="text-white">CONTACT US</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <section class="contact-section">
+    <div class="card contact-card">
+      <h4 class="text-center mb-4" style="color: purple;">Get in Touch</h4>
+
+      <form>
+        <div class="mb-3">
+          <label for="exampleFormControlInput1" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" rows="4" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <div class="text-center">
+          <button type="submit" class="btn btn-purple px-4">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+    <footer class="bg-dark text-light text-center py-4 mt-5">
+  <div class="container">
+    <h5 class="mb-3" style="color: purple;">Hotel Lunar</h5>
+    <p class="mb-1">Plot 24, Admiralty Way, Lekki Phase 1, Lagos State, Nigeria</p>
+    <p class="mb-1">📞 +234 901 234 5678 | 📧 info@hotellunar.ng</p>
+    <p class="mb-0">&copy; 2025 Hotel Lunar. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
